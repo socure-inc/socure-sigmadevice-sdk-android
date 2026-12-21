@@ -49,4 +49,4 @@ If minify is enabled in Gradle `minifyEnabled true` add the following in your pr
 ```
 
 ## Configuration and usage
-For instructions on how to configure the SDK, see the [RiskOS Digital Intelligence Android SDK guide](https://help.socure.com/riskos/docs/digital-intelligence-android-sdk).
+For instructions on how to configure the SDK, see the [RiskOS Digital Intelligence Android SDK guide](https://help.socure.com/riskos/developers/digital-intelligence-android-sdk).
